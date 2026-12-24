@@ -47,16 +47,16 @@
       "description": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!"
     },
     "1": {
+      "link": "https://warthunder.com/en/game/changelog/current/1934",
+      "banner": "https://staticfiles.warthunder.com/upload/image/0_2022_Anons/Aircraft/Su_30sm_Anons_c8de16d6ff0144f7e88ebc8b181608a2.jpg",
+      "title": "Update 2.63.0.42",
+      "description": "A bug that could occasionally cause an aircraft to display a different weapon preset from the one selected when opening the secondary weapons menu in the hangar has been fixed."
+    },
+    "2": {
       "link": "https://warthunder.com/en/game/changelog/current/1933",
       "banner": "https://staticfiles.warthunder.com/upload/image/0_2022_Anons/Aircraft/su_35s_Anons_fb140cae33ed038562e76e24783609b4.jpg",
       "title": "Update 2.63.0.32",
       "description": "When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode."
-    },
-    "2": {
-      "link": "https://warthunder.com/en/game/changelog/current/1932",
-      "banner": "https://staticfiles.warthunder.com/upload/image/0_2022_Anons/Aircraft/378_f_35a_77d7ee7bac50f6a7fc63471dc5997413.jpg",
-      "title": "Update 2.63.0.21",
-      "description": "The Battle Rating in Air Battles game modes has been increased from 15.0 to 15.3."
     }
   }
 }
